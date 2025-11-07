@@ -1,6 +1,6 @@
 //
-//  SwiftUIintroApp.swift
-//  SwiftUIintro
+//  HabitApp.swift
+//  Habit
 //
 //  Created by Giovanna Fazzi on 3/11/25.
 //

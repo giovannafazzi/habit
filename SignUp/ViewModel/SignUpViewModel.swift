@@ -1,6 +1,6 @@
 //
 //  SignUpViewModel.swift
-//  SwiftUIintro
+//  Habit
 //
 //  Created by Giovanna Fazzi on 7/11/25.
 //
